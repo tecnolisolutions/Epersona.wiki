@@ -5,7 +5,7 @@
 * [Historias de Usuario V1.0](Historias-de-Usuario-V1.0)
 -----------
 ### Diseno
-* Diseno UML de la Solucion
+* [Diseno UML de la Solucion](Diseno-UML-de-la-Solucion-V1.0)
 ----------
 ### Glosario
 * Glosario de Terminos
