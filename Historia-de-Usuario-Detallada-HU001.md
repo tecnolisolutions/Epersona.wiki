@@ -6,11 +6,10 @@
 | | * Si no hay personas registradas se debe de mostrar mensaje de “Registro de Datos Vacio” |
 | | * Al final de cada fila se deben ver los botones “Ver Detalles”, “Editar” y “Eliminar”|
 | | * Al inicio de la fila debe visualizarse el nombre de la carrera. |
-| | * Al final de cada fila se deben ver los botones “Ver Apuestas”, “Editar”, “Terminar” y “Eliminar” |
+| | * Al final de cada fila se deben ver los botones “Ver Detalles”, “Editar” y “Eliminar” |
 | Mockups|   ![image](https://user-images.githubusercontent.com/99685716/163677124-07141b82-6e95-4317-b98b-f83b0082218e.png)| 
 || ![image](https://user-images.githubusercontent.com/99685716/163677147-b5be5992-1e13-453c-8ffd-cb3041dc5e7a.png)|
-
-|Autor |jc.serranoo1@uniandes.edu.co|
+|Autor |jul.serr@yahoo.ca|
 
 ### Revisión
 
